@@ -1,0 +1,31 @@
+BasedOnStyle: LLVM
+Language: Cpp
+
+# Indentation
+IndentWidth: 4
+TabWidth: 4
+UseTab: Always
+
+# Braces style (Allman style)
+BreakBeforeBraces: Allman
+
+# Control statements formatting
+AllowShortIfStatementsOnASingleLine: false
+AllowShortLoopsOnASingleLine: false
+AllowShortFunctionsOnASingleLine: None
+
+# Indent blocks under control statements
+IndentCaseLabels: true
+IndentGotoLabels: true
+IndentPPDirectives: AfterHash
+
+# Alignment
+AlignAfterOpenBracket: Align
+AlignOperands: true
+AlignTrailingComments: true
+
+# Keep braces for clarity
+RemoveBracesLLVM: false
+
+# Line length
+ColumnLimit: 100

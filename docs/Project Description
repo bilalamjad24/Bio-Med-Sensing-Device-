@@ -1,0 +1,22 @@
+The device continuously acquires physiological data from multiple sensors: temperature readings from the MCP9808 digital temperature sensor, heart rate and SpO2 measurements using the MAX30100 optical sensor, and motion/gyroscopic data via the MPU-6050 IMU sensor. FreeRTOS handles multitasking, ensuring precise timing and responsiveness for sensor polling, data processing, and communication.
+A TinyML model runs inference directly on the STM32F047VE’s Cortex-M0 core to detect anomalies or health-related events locally, eliminating the need for cloud connectivity. This design enables low latency responses and preserves user privacy by keeping sensitive data on-device.
+Results and sensor status are transmitted via Bluetooth Low Energy (BLE) or UART interfaces, allowing seamless integration with external devices, mobile applications, or monitoring systems.
+Hardware Used
+STM32F047VE: ARM Cortex-M0 microcontroller with adequate processing power and peripherals for real-time embedded AI applications.
+MCP9808: High-accuracy digital temperature sensor for continuous body temperature monitoring.
+MAX30100: Integrated pulse oximetry and heart-rate monitor sensor.
+MPU-6050: Six-axis IMU combining a 3-axis gyroscope and 3-axis accelerometer for motion detection and orientation tracking.
+Optional: Logic analyzer for debugging and performance tuning.
+Software Tools Used
+STM32CubeIDE / Keil / IAR Embedded Workbench — for firmware development and flashing
+FreeRTOS — real-time OS for task scheduling and time management
+TensorFlow Lite for Microcontrollers (TinyML) — for running machine learning inference on the MCU
+Python — for sensor data collection, pre-processing, and model training
+Edge Impulse / TensorFlow — for designing, training, and deploying TinyML models
+Git — version control and collaboration
+Key Features
+Real-time acquisition of temperature, heart rate, SpO2, and motion data using FreeRTOS-managed tasks
+On-device AI-powered anomaly detection tailored for physiological monitoring
+BLE and UART communication interfaces for remote monitoring and alerts
+Modular architecture designed for easy expansion with additional sensors or connectivity options
+Optimized for low power consumption and real-time responsiveness on the STM32F047VE platform
